@@ -23,7 +23,7 @@
 - `has_many followers`
 
 
-## posts
+## `posts`
 
 
 | column name | data type | details |
@@ -41,7 +41,7 @@
 - `has_many comments`
 
 
-## comments
+## `comments`
 
 
 | column name | data type | details |
@@ -60,7 +60,7 @@
 - `belongs_to` post
 
 
-## kudos
+## `kudos`
 
 
 | column name | data type | details |
@@ -78,7 +78,7 @@
 - `belongs_to` post
 
 
-## follows
+## `follows`
 
 
 | column name | data type | details |
