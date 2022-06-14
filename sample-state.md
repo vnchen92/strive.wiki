@@ -1,4 +1,5 @@
-```{
+```
+{
   entities: {
     posts: {
       1: {
@@ -68,4 +69,5 @@
     PostForm: ["Title cannot be blank"],
   },
   session: { currentUserId: 9 }
-}```
+}
+```
