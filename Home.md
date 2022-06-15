@@ -6,7 +6,8 @@ Welcome to the strive wiki!
 
 + [MVP list](mvp-list)
 + [Schema](schema)
-+ [Frontend Routes and Components](routes)
 + [Sample State](sample-state)
++ [Frontend Routes and Components](frontend-routes)
++ [Backend Routes](backend-routes)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframe)
