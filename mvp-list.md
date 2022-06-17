@@ -39,7 +39,4 @@ Strive, a Strava clone, is a run and cycling tracking application that connects 
 - Users can search for other users or search for a club to join
 
 
-## Production README - 1 day
-
-
-## 8. Production README
+## 8. Production README - 1 day
