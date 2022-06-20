@@ -2,7 +2,7 @@ Welcome to the strive wiki!
 
 # Strive Design Documents
 
-### [Strive Heroku]()(this link does not work yet!)
+### [Strive Heroku](https://strive-for-strides.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
