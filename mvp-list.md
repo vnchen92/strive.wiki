@@ -13,10 +13,10 @@ Strive, a Strava clone, is a run and cycling tracking application that connects 
 - Users can't use any features without logging in
 
 
-## 3. Posts and Comments - 2 days
-- Users can create posts and comment on other user's posts
-- Users can update their existing posts and comments
-- Users can delete their posts and comments
+## 3. Posts - 2 days
+- Users can create posts
+- Users can update their existing posts
+- Users can delete their posts
 
 
 ## 4. Feed and Profile - 2 days
@@ -24,9 +24,10 @@ Strive, a Strava clone, is a run and cycling tracking application that connects 
 - Users have a public profile of their own posts and stats
 
 
-## 5. Kudos - 2 days
-- Users can give kudos to other user's posts
-- The kudo count is displayed for each post
+## 5. Comments - 2 days
+- Users can comment on their followers posts and their own posts
+- Users can update their existing comments
+- Users can delete their own comments
 
 
 ## 6. Follows - 2 days
@@ -35,8 +36,9 @@ Strive, a Strava clone, is a run and cycling tracking application that connects 
 - The number of users following a user is displayed
 
 
-## 7. Search - 1 day
-- Users can search for other users or search for a club to join
+## 7. Kudos - 1 day
+- Users can give kudos to other user's posts
+- The kudo count is displayed for each post
 
 
 ## 8. Production README - 1 day
