@@ -13,7 +13,7 @@ Strive, a Strava clone, is a run and cycling tracking application that connects 
 - Users can't use any features without logging in
 
 
-## 3. Posts - 2 days
+## 3. Activities - 2 days
 - Users can create posts
 - Users can update their existing posts
 - Users can delete their posts
