@@ -1,7 +1,7 @@
 ```
 {
   entities: {
-    posts: {
+    activities: {
       1: {
         id: 1,
         title: "Morning run",
@@ -22,34 +22,48 @@
       }
     },
     comments: {
-      5: {
-        id: 5,
-        body: "You got this!!",
-        userId: 4,
-        postId: 3
-     },
-      2: {
-        id: 2,
-        body: "That's waaaay better than me",
-        userId: 2,
-        postId: 1
-     }
+      3: {
+        5: {
+          id: 5,
+          body: "You got this!!",
+          userId: 4,
+          activityId: 3
+        },
+        6: {
+          id: 6,
+          body: "Woooohooooooooooo",
+          userId: 3,
+          activityId: 3
+        }
+      },
+      1: {
+        2: {
+          id: 2,
+          body: "That's waaaay better than me",
+          userId: 2,
+          postId: 1
+        }
+      }
     },
     users: {
       9: {
         id: 9,
-        username: "nomNoms",       
+        firstName: Vivian,
+        lastName: Chen,
+        email: viv@test.com      
       },
       7: {
         id: 7,
-        username: "sourD"
+        firstName: Daniel,
+        lastName: Chen,
+        email: sourD@yahoo.com
       }
     },
     kudos: {
         1: {
            id: 1, 
            userId: 4,
-           postId: 3
+           activityId: 3
         }
     },
     follows: {
@@ -61,12 +75,11 @@
     }
   },
   ui: {
-    loading: true/false,
     modal: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    PostForm: ["Title cannot be blank"],
+    ActivityForm: ["Title cannot be blank"],
   },
   session: { currentUserId: 9 }
 }
