@@ -10,4 +10,3 @@ Welcome to the strive wiki!
 + [Frontend Routes and Components](frontend-routes)
 + [Backend Routes](backend-routes)
 + [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframe)
